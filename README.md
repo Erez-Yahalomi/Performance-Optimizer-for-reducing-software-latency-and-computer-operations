@@ -1,4 +1,5 @@
-# Optimizer - a claude code skill and prompt for Reducing latency and Computer Operations.
+# Performance-Optimizer-for-reducing-software-latency-and-computer-operations
+.
 
 
 Developed by Erez Yahalomi 
