@@ -49,7 +49,7 @@ The entire folder – optimize, can be downloaded from this GitHub repository in
 
   - **Tiers:** remove unnecessary work → cut I/O and round trips → remove blocking → reuse results and cache → low-level tuning → AI/LLM cost.
 
-  - **Correctness check:** each change must pass the tests and an old-versus-new output comparison. The optimizer estimate trade off keeping the most significant modifications.
+  - **Correctness check:** each change must pass the tests and an old-versus-new output comparison. The optimizer estimate trade off keeping the code modifications of the most significant performances improvements.
 
 ## Output
 
