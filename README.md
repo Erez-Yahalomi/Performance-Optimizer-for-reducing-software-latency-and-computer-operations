@@ -61,7 +61,7 @@ The entire folder – optimize, can be downloaded from this GitHub repository in
 
 ## Safety
 
-Use this optimizer only on a copy of your software, never on the original or on a live production system. Run claude code in an isolated environment.
+Use this optimizer only on a copy of your software, never on the original or on a live production system. Move the the modified code to production after you made the proper QA that there are no bugs in the modified software and the system it interact with. Run claude code in an isolated environment.
 
 
 פותח על ידי ארז-יהלומי
